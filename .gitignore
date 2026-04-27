@@ -1,0 +1,33 @@
+﻿# Datos de entrada (los provee el docente)
+data/raw/*.csv
+
+# Modelos descargados de HuggingFace (~700 MB)
+models_cache/
+
+# Artefactos generados (regenerables ejecutando el notebook)
+outputs/
+experiments/*/*.png
+
+# Entorno virtual
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Variables de entorno y secrets
+.env
+*.env
+
+# PyCharm
+.idea/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Coverage reports
+.coverage
+coverage.xml
+htmlcov/
